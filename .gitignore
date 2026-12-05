@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Audio and transcription output
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
